@@ -1,0 +1,509 @@
+[
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 8.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.015625
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2.0478515625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 32.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.03125
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 8.1572265625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 128.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0625
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0634765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 512.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.125
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.1259765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2048.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.25
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.2509765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 8192.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.5
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.5009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 32768.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 1.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 1.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "naive",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": null,
+  "error": "OOM"
+ },
+ {
+  "mode": "fwd",
+  "impl": "ours",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2.0
+ },
+ {
+  "mode": "fwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2.0009765625
+ },
+ {
+  "mode": "fwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 0.0009765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 15.0
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2.0322265625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 512,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 1.033203125
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 62.0
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 4.1572265625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 1024,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 2.0654296875
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 252.015625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 8.1416015625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 2048,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 4.1455078125
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 1016.0
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 16.2509765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 4096,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 8.2587890625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 4080.0
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 32.5009765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 8192,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 16.5166015625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 16352.0
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 65.0009765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 16384,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 33.0322265625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": null,
+  "error": "OOM"
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 130.0009765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 32768,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 66.0634765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "naive",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": null,
+  "error": "OOM"
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "flash_sdpa (FA2)",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 260.0009765625
+ },
+ {
+  "mode": "fwd_bwd",
+  "impl": "mem_efficient_sdpa",
+  "N": 65536,
+  "B": 1,
+  "H": 8,
+  "D": 64,
+  "overhead_MB": 132.1259765625
+ }
+]

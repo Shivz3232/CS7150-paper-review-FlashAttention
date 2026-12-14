@@ -1,0 +1,445 @@
+{
+ "config": {
+  "n_layer": 6,
+  "n_head": 6,
+  "n_embd": 384,
+  "ctx": 256,
+  "batch": 64,
+  "iters": 3000,
+  "lr": 0.001,
+  "dropout": 0.2
+ },
+ "runs": {
+  "naive": {
+   "impl": "naive",
+   "curve": [
+    {
+     "iter": 0,
+     "train": 4.330543887615204,
+     "val": 4.321330857276917
+    },
+    {
+     "iter": 250,
+     "train": 2.0566292703151703,
+     "val": 2.1385002613067625
+    },
+    {
+     "iter": 500,
+     "train": 1.583593136072159,
+     "val": 1.7722223103046417
+    },
+    {
+     "iter": 750,
+     "train": 1.4137953162193297,
+     "val": 1.640376877784729
+    },
+    {
+     "iter": 1000,
+     "train": 1.3116541922092437,
+     "val": 1.570156815648079
+    },
+    {
+     "iter": 1250,
+     "train": 1.2442104160785674,
+     "val": 1.5303671538829804
+    },
+    {
+     "iter": 1500,
+     "train": 1.1910235911607743,
+     "val": 1.5245423018932343
+    },
+    {
+     "iter": 1750,
+     "train": 1.1420036733150483,
+     "val": 1.5139754444360733
+    },
+    {
+     "iter": 2000,
+     "train": 1.0973779141902924,
+     "val": 1.5101908534765243
+    },
+    {
+     "iter": 2250,
+     "train": 1.0613311499357223,
+     "val": 1.5249928206205368
+    },
+    {
+     "iter": 2500,
+     "train": 1.0310651019215584,
+     "val": 1.5271453469991685
+    },
+    {
+     "iter": 2750,
+     "train": 1.007242426276207,
+     "val": 1.5356732249259948
+    },
+    {
+     "iter": 3000,
+     "train": 0.9922718152403831,
+     "val": 1.5450294733047485
+    }
+   ],
+   "train_seconds": 89.08317711998961,
+   "tokens_per_sec": 551754.0077605814,
+   "peak_mem_GB": 2.526287078857422
+  },
+  "flash_sdpa (FA2)": {
+   "impl": "flash_sdpa (FA2)",
+   "curve": [
+    {
+     "iter": 0,
+     "train": 4.330544054508209,
+     "val": 4.321330571174622
+    },
+    {
+     "iter": 250,
+     "train": 2.061245435476303,
+     "val": 2.1474615156650545
+    },
+    {
+     "iter": 500,
+     "train": 1.5824763417243957,
+     "val": 1.7685184746980667
+    },
+    {
+     "iter": 750,
+     "train": 1.4104145884513855,
+     "val": 1.6342907667160034
+    },
+    {
+     "iter": 1000,
+     "train": 1.3119248747825623,
+     "val": 1.5712095737457275
+    },
+    {
+     "iter": 1250,
+     "train": 1.2423112958669662,
+     "val": 1.5297642707824708
+    },
+    {
+     "iter": 1500,
+     "train": 1.1908992379903793,
+     "val": 1.5253393054008484
+    },
+    {
+     "iter": 1750,
+     "train": 1.1397589296102524,
+     "val": 1.5134574592113494
+    },
+    {
+     "iter": 2000,
+     "train": 1.0985326707363128,
+     "val": 1.5161873877048493
+    },
+    {
+     "iter": 2250,
+     "train": 1.0599518924951554,
+     "val": 1.5291991442441941
+    },
+    {
+     "iter": 2500,
+     "train": 1.031906646490097,
+     "val": 1.528830337524414
+    },
+    {
+     "iter": 2750,
+     "train": 1.0080757588148117,
+     "val": 1.5360049664974214
+    },
+    {
+     "iter": 3000,
+     "train": 0.9929053381085395,
+     "val": 1.547082331776619
+    }
+   ],
+   "train_seconds": 58.03371470300726,
+   "tokens_per_sec": 846955.9505459847,
+   "peak_mem_GB": 1.7692956924438477
+  }
+ },
+ "kernel_swap_eval": {
+  "flash_sdpa (FA2)": {
+   "train": 0.9929053381085395,
+   "val": 1.547082331776619
+  },
+  "naive": {
+   "train": 0.9929037541151047,
+   "val": 1.5470789819955826
+  },
+  "ours": {
+   "train": 0.9929039448499679,
+   "val": 1.5470807939767837
+  }
+ },
+ "samples": {
+  "flash_sdpa (FA2)": "\nWhich was that done wounder, distanding, when he\nshould follow the were shrunge but before.\n\nGentleman:\nHis enemy did against your haste himself.\n\nHORTENSIO:\nMy lord, I'll follow you in with wur revenge:\nI make the garland chosen, I think my breast\nI have a sworn to my heart true: I saw it\nseem't: and I am ablement aboded, and for him\nto soon, he is fleeting to come: at the news\nshall be of the pawn, and we be as a worth\nThat as Troy's man asked as sentence down: as pass\n'Tis safe, struck now; a",
+  "ours": "\nIf that feast, the morning moves are like to see\nThe came of York and Edward well, or this king.\nWhat is it? Tell me, and that with his soldiers.\nWere this that would chance thou not speaking\nThou wears on me, my son and meet with tears,\nI mean the same way so late; my is destructed\nMake the dangerous of the lord, the diaf, with weed,\nThose dearest notices of your dispatch;\nYour summon and your pawns and weeping butchers\nThat as you on my faithful was to love!\n\nQUEEN MARGARET:\nI saw that well ha"
+ },
+ "samples_identical": false,
+ "ctx_sweep": [
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 256,
+   "batch": 16,
+   "tokens_per_sec": 184621.466777408,
+   "ms_per_step": 22.185935750030694,
+   "peak_mem_GB": 0.7924900054931641
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 256,
+   "batch": 16,
+   "tokens_per_sec": 242101.76962985203,
+   "ms_per_step": 16.91850500003511,
+   "peak_mem_GB": 0.5787506103515625
+  },
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 512,
+   "batch": 16,
+   "tokens_per_sec": 341283.22157997836,
+   "ms_per_step": 24.00352400002248,
+   "peak_mem_GB": 1.80808687210083
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 512,
+   "batch": 16,
+   "tokens_per_sec": 487405.0644645419,
+   "ms_per_step": 16.807375625035093,
+   "peak_mem_GB": 0.9258990287780762
+  },
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 1024,
+   "batch": 16,
+   "tokens_per_sec": 284700.3095799685,
+   "ms_per_step": 57.548233875024835,
+   "peak_mem_GB": 5.485199451446533
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 1024,
+   "batch": 16,
+   "tokens_per_sec": 805216.8804474241,
+   "ms_per_step": 20.34731312500071,
+   "peak_mem_GB": 1.6015586853027344
+  },
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 2048,
+   "batch": 16,
+   "tokens_per_sec": 178676.95718090987,
+   "ms_per_step": 183.3924223749932,
+   "peak_mem_GB": 19.033852100372314
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 2048,
+   "batch": 16,
+   "tokens_per_sec": 869885.9721460902,
+   "ms_per_step": 37.669305000008535,
+   "peak_mem_GB": 3.0055580139160156
+  },
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 4096,
+   "batch": 16,
+   "error": "OOM"
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 4096,
+   "batch": 16,
+   "tokens_per_sec": 798714.6599996523,
+   "ms_per_step": 82.0518306250051,
+   "peak_mem_GB": 5.731037139892578
+  },
+  {
+   "mode": "train",
+   "impl": "naive",
+   "ctx": 8192,
+   "batch": 16,
+   "error": "OOM"
+  },
+  {
+   "mode": "train",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 8192,
+   "batch": 16,
+   "tokens_per_sec": 650090.4045608772,
+   "ms_per_step": 201.62118849998478,
+   "peak_mem_GB": 11.166736602783203
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 256,
+   "batch": 16,
+   "tokens_per_sec": 610735.1918692926,
+   "ms_per_step": 6.70667100001765,
+   "peak_mem_GB": 0.18971824645996094
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 256,
+   "batch": 16,
+   "tokens_per_sec": 872455.1649373234,
+   "ms_per_step": 4.69479712495513,
+   "peak_mem_GB": 0.15917396545410156
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 256,
+   "batch": 16,
+   "tokens_per_sec": 760383.9409842249,
+   "ms_per_step": 5.386752374988646,
+   "peak_mem_GB": 0.15917396545410156
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 512,
+   "batch": 16,
+   "tokens_per_sec": 1199505.957879475,
+   "ms_per_step": 6.829478374982045,
+   "peak_mem_GB": 0.36256980895996094
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 512,
+   "batch": 16,
+   "tokens_per_sec": 1680430.163040262,
+   "ms_per_step": 4.874942250012282,
+   "peak_mem_GB": 0.20549964904785156
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 512,
+   "batch": 16,
+   "tokens_per_sec": 1485606.2512777532,
+   "ms_per_step": 5.514247125006477,
+   "peak_mem_GB": 0.20549964904785156
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 1024,
+   "batch": 16,
+   "tokens_per_sec": 764377.4540100272,
+   "ms_per_step": 21.43443649998744,
+   "peak_mem_GB": 0.9917201995849609
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 1024,
+   "batch": 16,
+   "tokens_per_sec": 3124959.543877056,
+   "ms_per_step": 5.242947874990023,
+   "peak_mem_GB": 0.30071449279785156
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 1024,
+   "batch": 16,
+   "tokens_per_sec": 2663747.881410212,
+   "ms_per_step": 6.150732249977864,
+   "peak_mem_GB": 0.30071449279785156
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 2048,
+   "batch": 16,
+   "tokens_per_sec": 477754.3907765762,
+   "ms_per_step": 68.58754337503115,
+   "peak_mem_GB": 3.374898910522461
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 2048,
+   "batch": 16,
+   "tokens_per_sec": 3113171.067152758,
+   "ms_per_step": 10.5256021250284,
+   "peak_mem_GB": 0.48955726623535156
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 2048,
+   "batch": 16,
+   "tokens_per_sec": 2604931.6106091435,
+   "ms_per_step": 12.579216999995424,
+   "peak_mem_GB": 0.48955726623535156
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 4096,
+   "batch": 16,
+   "tokens_per_sec": 249615.344448197,
+   "ms_per_step": 262.54796212498377,
+   "peak_mem_GB": 12.647115707397461
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 4096,
+   "batch": 16,
+   "tokens_per_sec": 2792236.915865766,
+   "ms_per_step": 23.47078775,
+   "peak_mem_GB": 0.8672428131103516
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 4096,
+   "batch": 16,
+   "tokens_per_sec": 2307068.50925903,
+   "ms_per_step": 28.406612000026144,
+   "peak_mem_GB": 0.8672428131103516
+  },
+  {
+   "mode": "inference",
+   "impl": "naive",
+   "ctx": 8192,
+   "batch": 16,
+   "error": "OOM"
+  },
+  {
+   "mode": "inference",
+   "impl": "flash_sdpa (FA2)",
+   "ctx": 8192,
+   "batch": 16,
+   "tokens_per_sec": 2183060.5451822723,
+   "ms_per_step": 60.04047862495554,
+   "peak_mem_GB": 1.6255435943603516
+  },
+  {
+   "mode": "inference",
+   "impl": "ours",
+   "ctx": 8192,
+   "batch": 16,
+   "tokens_per_sec": 1767445.9781114475,
+   "ms_per_step": 74.15898512499552,
+   "peak_mem_GB": 1.6255435943603516
+  }
+ ]
+}
